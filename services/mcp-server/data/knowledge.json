@@ -1,0 +1,33 @@
+{
+  "demo_data": true,
+  "documents": [
+    {
+      "title": "Delivery and Installation Policy (Demo)",
+      "content": "Delivery and installation policy for the Afton Fitness demo store.\nStandard delivery takes 3 to 7 business days within the demo service area. Large equipment such as treadmills, power racks and ellipticals includes free doorstep delivery on demo orders above Rs 20,000. Installation is free for treadmills and power racks within city limits and is scheduled within 48 hours of delivery. Customers should keep a clear space ready before the installation visit and ensure lift or staircase access for large boxes. If delivery is missed twice, the demo store may charge a re-delivery fee. Delivery timelines can change during festivals and severe weather, and the support team confirms the slot on WhatsApp before dispatch."
+    },
+    {
+      "title": "Warranty and Returns Policy (Demo)",
+      "content": "Warranty and returns policy for the Afton Fitness demo store.\nDemo treadmills carry a 2 year motor warranty and 1 year warranty on parts and labour. Exercise bikes and rowers carry a 1 year warranty. Accessories carry a 6 month manufacturing-defect warranty. Warranty does not cover damage from misuse, water exposure, voltage fluctuation without a stabiliser, or commercial gym use of home equipment. Unused products can be returned within 7 days in original packaging. Used equipment is inspected before any refund decision. To start a warranty claim, raise a support ticket with your order details and a short video of the issue."
+    },
+    {
+      "title": "Treadmill Buying Guide (Demo)",
+      "content": "How to choose a treadmill for home use in India.\nFor walking and light jogging, a 1.75 to 2.0 HP motor and a belt around 400 by 1100 mm is usually enough. Regular runners should look for at least 2.5 HP, a wider belt near 450 mm, and auto incline. Check the maximum user weight and keep at least 20 kg of headroom above the heaviest user. Measure your room and door width before ordering, and prefer a foldable deck for small flats. A cushioned deck reduces joint impact. Use a voltage stabiliser where power fluctuation is common, lubricate the belt as instructed, and keep the area behind the treadmill clear for safety."
+    },
+    {
+      "title": "Home Gym Starter Guide (Demo)",
+      "content": "Building a home gym on a budget.\nStart with adjustable dumbbells, an adjustable bench, resistance bands and a mat. That combination covers push, pull, legs and core training for most beginners. Add a spin bike or rower later for cardio if space allows. A power rack makes sense only when you train with a barbell regularly and have ceiling height and floor protection. Rubber flooring tiles protect tiles and reduce noise. Prioritise equipment you will use three times a week over impressive machines that gather dust. The demo home gym starter kit bundles dumbbells, bench, bands and a mat for beginners."
+    },
+    {
+      "title": "Payments, EMI and Offers (Demo)",
+      "content": "Payments, EMI and offers for the Afton Fitness demo store.\nThe demo store accepts UPI, cards and net banking. EMI options depend on the customer's bank and card eligibility and are confirmed at checkout or by the sales team. Demo prices shown by the assistant come only from the demo catalogue. The assistant cannot promise discounts, price matches or special offers. For a formal quotation, bulk orders, or commercial gym setup pricing, ask the assistant to create a sales lead and the team will respond with a written quote."
+    },
+    {
+      "title": "Support and Service FAQ (Demo)",
+      "content": "Support and service frequently asked questions.\nFor a product that stops working, first check the power cable, safety key on treadmills, and the fuse. If the issue continues, raise a support ticket describing the model, the error shown, and when the problem started. Spare parts such as belts, motors and consoles are ordered after diagnosis. Annual maintenance visits include belt alignment, lubrication, bolt tightening and motor cleaning. Customers can ask the assistant for a ticket status using their ticket id. For urgent safety issues such as smoke, sparking or a burning smell, switch off the equipment and contact support immediately."
+    },
+    {
+      "title": "Commercial Gym Setup (Demo)",
+      "content": "Commercial gym setup enquiries.\nAfton Fitness demo also handles enquiries for apartment gyms, office fitness rooms and small commercial gyms. A typical starter commercial setup includes cardio machines, a strength zone with racks and benches, dumbbells, flooring and mirrors. Pricing for commercial projects is quote-based because layout, flooring and installation vary by site. The assistant cannot invent a commercial package price. Share your city, floor area and budget range and ask for a sales lead so the team can prepare a site-specific quotation."
+    }
+  ]
+}
