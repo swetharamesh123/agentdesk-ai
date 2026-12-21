@@ -18,10 +18,10 @@ generic: swap the catalogue and knowledge base and it serves any support/sales d
 
 | Surface | URL |
 |---|---|
-| Web app (Vercel) | _add after deploy — see [Deployment](#deployment-vercel--render--neon)_ |
-| Agent API (Render) | _add after deploy_ |
+| Web app (Vercel) | https://agentdesk-ai-theta.vercel.app |
+| Agent API (Vercel) | https://agentdesk-api-ten.vercel.app |
 | API docs (OpenAPI) | `<api-url>/docs` |
-| MCP server (Render) | _add after deploy_ |
+| MCP server | Run locally over stdio/HTTP — see [MCP usage](#mcp-usage); Render blueprint included for hosted deploy |
 
 Demo admin login: `admin@agentdesk.ai` / `demo1234` (change `DEMO_ADMIN_PASSWORD` in production).
 Guest chat needs no login.
