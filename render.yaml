@@ -1,0 +1,43 @@
+# Render Blueprint: agent-api + mcp-server.
+# Web frontend deploys to Vercel (root directory: apps/web).
+# Database: create a free Neon Postgres and paste its connection string
+# into DATABASE_URL, or uncomment the Render Postgres block below.
+services:
+  - type: web
+    name: agentdesk-api
+    runtime: docker
+    dockerfilePath: ./services/agent-api/Dockerfile
+    dockerContext: ./services/agent-api
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false # paste Neon Postgres URL (postgresql://...)
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false # your Vercel URL, e.g. https://agentdesk.vercel.app
+      - key: OPENAI_API_KEY
+        sync: false # optional; empty = MockLLM demo mode
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: DEMO_ADMIN_EMAIL
+        value: admin@agentdesk.ai
+      - key: DEMO_ADMIN_PASSWORD
+        sync: false # set a strong demo password in production
+
+  - type: web
+    name: agentdesk-mcp
+    runtime: docker
+    dockerfilePath: ./services/mcp-server/Dockerfile
+    dockerContext: ./services/mcp-server
+    plan: free
+    envVars:
+      - key: MCP_TRANSPORT
+        value: streamable-http
+
+# databases:
+#   - name: agentdesk-db
+#     plan: free
+#     databaseName: agentdesk
+#     user: agentdesk
